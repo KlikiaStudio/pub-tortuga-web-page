@@ -169,6 +169,36 @@
   }, { threshold: 0.5 });
   counters.forEach(el => counterIO.observe(el));
 
+  // Modal de la carta completa
+  const cartaModalOverlay = document.getElementById('cartaModalOverlay');
+  const cartaModalClose = document.getElementById('cartaModalClose');
+  const cartaOpenBtns = document.querySelectorAll('.js-open-carta-modal');
+  let cartaLastFocused = null;
+
+  function openCartaModal() {
+    cartaLastFocused = document.activeElement;
+    cartaModalOverlay.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    cartaModalClose.focus();
+  }
+
+  function closeCartaModal() {
+    cartaModalOverlay.classList.remove('open');
+    document.body.style.overflow = '';
+    if (cartaLastFocused) cartaLastFocused.focus();
+  }
+
+  if (cartaModalOverlay && cartaModalClose) {
+    cartaOpenBtns.forEach(btn => btn.addEventListener('click', openCartaModal));
+    cartaModalClose.addEventListener('click', closeCartaModal);
+    cartaModalOverlay.addEventListener('click', (e) => {
+      if (e.target === cartaModalOverlay) closeCartaModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && cartaModalOverlay.classList.contains('open')) closeCartaModal();
+    });
+  }
+
   // Subtle parallax on carta background
   const cartaParallax = document.getElementById('cartaParallax');
   const cartaSection = document.getElementById('carta');
