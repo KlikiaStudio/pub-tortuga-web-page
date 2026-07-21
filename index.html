@@ -94,9 +94,14 @@
       <p>Consulta nuestra carta completa. Precios y platos reales, tal cual los servimos en sala.</p>
     </div>
     <div class="carta-content">
-      <div class="carta-image-frame reveal scale">
-        <img src="assets/carta.jpg" alt="Carta de Pub Tortuga Benicarló con platos y precios" loading="lazy">
-      </div>
+      <button type="button" class="carta-cta reveal scale js-open-carta-modal" aria-haspopup="dialog" aria-controls="cartaModal">
+        <span class="carta-cta-icon">📖</span>
+        <span class="carta-cta-text">
+          <span class="carta-cta-label">Ver la carta completa</span>
+          <span class="carta-cta-desc">Todos nuestros platos, tapas y precios</span>
+        </span>
+        <span class="carta-cta-arrow">→</span>
+      </button>
       <div class="carta-side reveal">
         <h3>Un mismo espacio, toda la jornada</h3>
         <p>Desde la apertura hasta el cierre, la carta te acompaña ya sea que vengas a comer, cenar o simplemente tomar algo con amigos frente al puerto.</p>
@@ -209,6 +214,111 @@
     </div>
   </div>
 </footer>
+
+<div class="carta-modal-overlay" id="cartaModalOverlay">
+  <div class="carta-modal" id="cartaModal" role="dialog" aria-modal="true" aria-labelledby="cartaModalTitle">
+    <button type="button" class="carta-modal-close" id="cartaModalClose" aria-label="Cerrar carta">✕</button>
+    <div class="carta-modal-scroll">
+      <div class="carta-modal-header">
+        <img src="assets/logo.jpg" alt="Logo Pub Tortuga Benicarló" class="carta-modal-logo">
+        <h2 id="cartaModalTitle">Pub Tortuga</h2>
+        <p class="carta-modal-subtitle">Carta de Comidas</p>
+      </div>
+
+      <div class="carta-menu-grid">
+
+        <div class="menu-col">
+          <h3 class="menu-cat">Tapeo</h3>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Tellinas</span><span class="menu-item-line"></span><span class="menu-item-price">9,80 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Alitas (8 uds)</span><span class="menu-item-line"></span><span class="menu-item-price">6,20 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Sepia</span><span class="menu-item-line"></span><span class="menu-item-price">7,50 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Patatas bravas</span><span class="menu-item-line"></span><span class="menu-item-price">5,90 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Patatas salsa cheddar</span><span class="menu-item-line"></span><span class="menu-item-price">5,90 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Palitos de pollo 8 especias</span><span class="menu-item-line"></span><span class="menu-item-price">6,30 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Palitos de mozzarella (6 uds)</span><span class="menu-item-line"></span><span class="menu-item-price">6,30 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Palitos de berenjena frita con miel</span><span class="menu-item-line"></span><span class="menu-item-price">6,30 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Aros de cebolla crujientes</span><span class="menu-item-line"></span><span class="menu-item-price">5,90 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Croquetas de jamón (unidad)</span><span class="menu-item-line"></span><span class="menu-item-price">1,20 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Croquetas de setas (unidad)</span><span class="menu-item-line"></span><span class="menu-item-price">1,20 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Croquetas de bacalao (unidad)</span><span class="menu-item-line"></span><span class="menu-item-price">1,20 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Croquetas de pollo (unidad)</span><span class="menu-item-line"></span><span class="menu-item-price">1,20 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Mejillones al vapor</span><span class="menu-item-line"></span><span class="menu-item-price">6,90 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Mejillones con picada de ajo y perejil</span><span class="menu-item-line"></span><span class="menu-item-price">6,90 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Parrillada de verduras</span><span class="menu-item-line"></span><span class="menu-item-price">8,50 €</span></div><div class="menu-item-desc">Cebolla, pimiento, calabacín, berenjena, tomate y patata</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Fajitas de pollo (3 uds)</span><span class="menu-item-line"></span><span class="menu-item-price">6,50 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Pallaeta</span><span class="menu-item-line"></span><span class="menu-item-price">11,50 €</span></div><div class="menu-item-desc">Berberechos, mejillones, boquerones, atún y aceitunas rellenas</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Boquerones en vinagre</span><span class="menu-item-line"></span><span class="menu-item-price">5,90 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Gambitas saladas</span><span class="menu-item-line"></span><span class="menu-item-price">5,90 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Calamares a la andaluza</span><span class="menu-item-line"></span><span class="menu-item-price">8,50 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Nachos con queso</span><span class="menu-item-line"></span><span class="menu-item-price">6,90 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Jalapeños rellenos de queso</span><span class="menu-item-line"></span><span class="menu-item-price">6,90 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Ensaladilla rusa</span><span class="menu-item-line"></span><span class="menu-item-price">6,30 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Tabla de jamón y pan con tomate</span><span class="menu-item-line"></span><span class="menu-item-price">12,00 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Morcilla de Burgos con cebolla caramelizada</span><span class="menu-item-line"></span><span class="menu-item-price">7,50 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Ortigas</span><span class="menu-item-line"></span><span class="menu-item-price">13,50 €</span></div></div>
+
+          <h3 class="menu-cat" style="margin-top:32px;">Ensaladas</h3>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Ensalada clásica</span><span class="menu-item-line"></span><span class="menu-item-price">7,50 €</span></div><div class="menu-item-desc">Lechuga, huevo, espárragos, atún, cebolla y tomate</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Ensalada tortuga</span><span class="menu-item-line"></span><span class="menu-item-price">8,90 €</span></div><div class="menu-item-desc">Lechuga, crujiente de pollo, queso de cabra, parmesano, tomate, nueces, aceitunas y salsa yogurt</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Ensalada de tomate</span><span class="menu-item-line"></span><span class="menu-item-price">7,50 €</span></div><div class="menu-item-desc">Tomate en rodajas, parmesano, anchoas y orégano</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Ensalada tropical</span><span class="menu-item-line"></span><span class="menu-item-price">7,90 €</span></div><div class="menu-item-desc">Arroz, cherry, mango, piña, calabacín y semillas de chía</div></div>
+        </div>
+
+        <div class="menu-col">
+          <h3 class="menu-cat">Huevos</h3>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Huevos rotos con jamón</span><span class="menu-item-line"></span><span class="menu-item-price">8,90 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Huevos rotos con chistorra</span><span class="menu-item-line"></span><span class="menu-item-price">8,90 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Huevos rotos con foie</span><span class="menu-item-line"></span><span class="menu-item-price">8,90 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Huevos rotos con ajetes y gambas</span><span class="menu-item-line"></span><span class="menu-item-price">8,90 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Revuelto de setas y jamón</span><span class="menu-item-line"></span><span class="menu-item-price">8,90 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Revuelto de ajetes y gambas</span><span class="menu-item-line"></span><span class="menu-item-price">8,90 €</span></div></div>
+
+          <h3 class="menu-cat" style="margin-top:32px;">Bocatas</h3>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Hamburguesa especial</span><span class="menu-item-line"></span><span class="menu-item-price">6,90 €</span></div><div class="menu-item-desc">Bacon, tomate, huevo, lechuga, queso y patata</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Hamburguesa vegana</span><span class="menu-item-line"></span><span class="menu-item-price">6,90 €</span></div><div class="menu-item-desc">Burguer vegetal, tomate, lechuga, cebolla y pepinillo</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Sandwich triple</span><span class="menu-item-line"></span><span class="menu-item-price">6,80 €</span></div><div class="menu-item-desc">Lechuga, tomate, huevo, queso, jamón york, atún y pechuga</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Sandwich mixto</span><span class="menu-item-line"></span><span class="menu-item-price">3,80 €</span></div><div class="menu-item-desc">Jamón york y queso</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Sandwich serrano</span><span class="menu-item-line"></span><span class="menu-item-price">4,80 €</span></div><div class="menu-item-desc">Jamón, queso, huevo y tomate</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Sepia</span><span class="menu-item-line"></span><span class="menu-item-price">6,90 €</span></div><div class="menu-item-desc">Sepia plancha y mayonesa</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Lomo con bacon</span><span class="menu-item-line"></span><span class="menu-item-price">6,20 €</span></div><div class="menu-item-desc">Lomo, bacon, queso, huevo y tomate</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Crujiente de pollo</span><span class="menu-item-line"></span><span class="menu-item-price">6,20 €</span></div><div class="menu-item-desc">Pollo rebozado, tomate, lechuga y mayonesa</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Serranito</span><span class="menu-item-line"></span><span class="menu-item-price">6,20 €</span></div><div class="menu-item-desc">Lomo, jamón, pimiento y tomate</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Calamares</span><span class="menu-item-line"></span><span class="menu-item-price">6,90 €</span></div><div class="menu-item-desc">Calamar rebozado a la andaluza, mayonesa y perejil</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Vegetal</span><span class="menu-item-line"></span><span class="menu-item-price">6,20 €</span></div><div class="menu-item-desc">Atún, mayonesa, tomate y lechuga</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Sobrasada</span><span class="menu-item-line"></span><span class="menu-item-price">6,20 €</span></div><div class="menu-item-desc">Queso, sobrasada y cebolla caramelizada</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Con-Pota</span><span class="menu-item-line"></span><span class="menu-item-price">6,20 €</span></div><div class="menu-item-desc">Pechuga, queso de cabra y compota de manzana</div></div>
+          <p class="menu-note">Ingredientes extra 0,50 € · Ración extra de pan 1,00 €</p>
+        </div>
+
+        <div class="menu-col">
+          <h3 class="menu-cat">Hot Dog</h3>
+          <p class="menu-note" style="margin-top:-6px; margin-bottom:16px;">Perritos calientes acompañados de patatas fritas caseras</p>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Hot Dog clásico</span><span class="menu-item-line"></span><span class="menu-item-price">5,90 €</span></div><div class="menu-item-desc">Perrito XL, cebolla crujiente, queso y pepinillo</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Hot Dog Hawaiano</span><span class="menu-item-line"></span><span class="menu-item-price">5,90 €</span></div><div class="menu-item-desc">Perrito XL, cebolla crujiente, queso y piña</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Hot Dog Tortuga</span><span class="menu-item-line"></span><span class="menu-item-price">5,90 €</span></div><div class="menu-item-desc">Perrito XL, cebolla crujiente, queso, bacon y crujiente de jalapeño</div></div>
+
+          <h3 class="menu-cat" style="margin-top:32px;">Pitas</h3>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Pollo 8 especias</span><span class="menu-item-line"></span><span class="menu-item-price">5,20 €</span></div><div class="menu-item-desc">Pollo 8 especias, tomate, lechuga y mayonesa</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Piña</span><span class="menu-item-line"></span><span class="menu-item-price">5,20 €</span></div><div class="menu-item-desc">Pollo al curry, queso fundido y piña natural</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Calamares</span><span class="menu-item-line"></span><span class="menu-item-price">5,80 €</span></div><div class="menu-item-desc">Calamar rebozado a la andaluza, mayonesa y perejil</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Vegetal</span><span class="menu-item-line"></span><span class="menu-item-price">5,20 €</span></div><div class="menu-item-desc">Tomate, lechuga, cebolla dulce, berenjena frita con miel y mayonesa</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Atún</span><span class="menu-item-line"></span><span class="menu-item-price">5,20 €</span></div><div class="menu-item-desc">Atún, mayonesa, huevo duro y lechuga</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">"Laura"</span><span class="menu-item-line"></span><span class="menu-item-price">5,20 €</span></div><div class="menu-item-desc">Pechuga, guacamole, queso y cebolla caramelizada</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">"Pepote"</span><span class="menu-item-line"></span><span class="menu-item-price">5,20 €</span></div><div class="menu-item-desc">Pechuga, mayonesa, tomate y huevo</div></div>
+
+          <h3 class="menu-cat" style="margin-top:32px;">Postres</h3>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Helados Ben &amp; Jerry's</span><span class="menu-item-line"></span><span class="menu-item-price">3,80 €</span></div><div class="menu-item-desc">Chocolate brownie · Strawberry cheesecake · Vainilla cookies</div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Coulant de chocolate con helado de vainilla</span><span class="menu-item-line"></span><span class="menu-item-price">4,50 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Brownie con helado de vainilla</span><span class="menu-item-line"></span><span class="menu-item-price">4,50 €</span></div></div>
+          <div class="menu-item"><div class="menu-item-row"><span class="menu-item-name">Gofre de chocolate</span><span class="menu-item-line"></span><span class="menu-item-price">4,50 €</span></div></div>
+        </div>
+
+      </div>
+
+      <div class="carta-modal-footer">🐢 Pub Tortuga Benicarló 🐢</div>
+    </div>
+  </div>
+</div>
 
 <script src="js/script.js"></script>
 
